@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["98THQU4WB6.org.siyana.app"],
+        "components": [
+          { "/": "/preche*" },
+          { "/": "/conference*" },
+          { "/": "/rappel*" },
+          { "/": "/paiement*" }
+        ]
+      }
+    ]
+  }
+}
